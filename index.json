@@ -1,0 +1,37 @@
+{
+  "name": "Leitura Extensões",
+  "badgeLabel": "LE",
+  "signingKey": "b2f6aad70e5bf9c84b914843c68753111b94d669b77a071329772dfb78ee918e",
+  "contact": {
+    "website": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main",
+    "discord": null
+  },
+  "iconUrl": null,
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "LerHentais",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.lerhentais",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": 1704296599492816282,
+            "name": "LerHentais",
+            "language": "pt-BR",
+            "homeUrl": "https://lerhentais.com",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
+      }
+    ]
+  },
+  "extensionListUrl": null
+}
