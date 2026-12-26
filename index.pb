@@ -1,8 +1,8 @@
 
-Leitura Extens√µesLE@b2f6aad70e5bf9c84b914843c68753111b94d669b77a071329772dfb78ee918e"D
+Leitura Extens√µesLE@c198a77d185d16ab3e49db2697849b7b86be03f4fbddf659db336c763f0ebad1"D
 Bhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main™À
 »
 
 LerHentais+eu.kanade.tachiyomi.extension.pt.lerhentais√
-ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.6.1.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.6(ëº21.6.18B5ö€≥Â£ó∏”
+ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.2.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(íº21.4.28B5ö€≥Â£ó∏”
 LerHentaispt-BR"https://lerhentais.com
