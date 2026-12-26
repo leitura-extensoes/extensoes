@@ -4,5 +4,5 @@ Bhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/mainªË
 È
 
 LerHentais+eu.kanade.tachiyomi.extension.pt.lerhentaisÃ
-ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.2.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(’¼21.4.28B5šÛ³å£—¸Ó
+ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.3.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(“¼21.4.38B5šÛ³å£—¸Ó
 LerHentaispt-BR"https://lerhentais.com
