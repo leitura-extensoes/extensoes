@@ -1,7 +1,7 @@
 {
   "name": "Leitura Extensões",
   "badgeLabel": "LE",
-  "signingKey": "c198a77d185d16ab3e49db2697849b7b86be03f4fbddf659db336c763f0ebad1",
+  "signingKey": "3f5de5b364a6aad5206fb8257364d0fb56ac307c4c7ef758e60665ab0424eecc",
   "contact": {
     "website": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main",
     "discord": null
@@ -24,6 +24,28 @@
           {
             "id": 1704296599492816282,
             "name": "LerHentais",
+            "language": "pt-BR",
+            "homeUrl": "https://lerhentais.com",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
+      },
+      {
+        "name": "Fontes Unidas",
+        "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/fontesunidas.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": 104001,
+        "versionName": "1.4.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": 614283950172839405,
+            "name": "Fontes Unidas",
             "language": "pt-BR",
             "homeUrl": "https://lerhentais.com",
             "mirrorUrls": [],
