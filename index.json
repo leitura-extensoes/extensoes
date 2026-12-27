@@ -35,12 +35,12 @@
         "name": "Fontes Unidas",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/fontesunidas.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104003,
-        "versionName": "1.4.3",
+        "versionCode": 104004,
+        "versionName": "1.4.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
