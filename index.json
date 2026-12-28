@@ -32,20 +32,20 @@
         ]
       },
       {
-        "name": "Fontes Unidas",
+        "name": "Momoiro Library",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.6.apk",
-          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/fontesunidas.png"
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.7.apk",
+          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104006,
-        "versionName": "1.4.6",
+        "versionCode": 104007,
+        "versionName": "1.4.7",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": 614283950172839405,
-            "name": "Fontes Unidas",
+            "name": "Momoiro Library",
             "language": "pt-BR",
             "homeUrl": "https://lerhentais.com",
             "mirrorUrls": [],
