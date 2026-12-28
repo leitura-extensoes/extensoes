@@ -8,4 +8,4 @@ ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyom
 LerHentaispt-BR"https://lerhentais.com
 Ö
 Fontes Unidas.eu.kanade.tachiyomi.extension.all.fontesunidasÈ
-lhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.5.apkXhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/fontesunidas.png"1.4(Å¬21.4.58B8í»šŠøÿ—ÃFontes Unidaspt-BR"https://lerhentais.com
+lhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.6.apkXhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/fontesunidas.png"1.4(Æ¬21.4.68B8í»šŠøÿ—ÃFontes Unidaspt-BR"https://lerhentais.com
