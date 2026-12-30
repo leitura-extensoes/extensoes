@@ -35,18 +35,18 @@
         "name": "Momoiro Library",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.30.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.31.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104030,
-        "versionName": "1.4.30",
+        "versionCode": 104031,
+        "versionName": "1.4.31",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": 614283950172839405,
             "name": "Momoiro Library",
-            "language": "pt-BR",
+            "language": "all",
             "homeUrl": "https://lerhentais.com",
             "mirrorUrls": [],
             "message": null
