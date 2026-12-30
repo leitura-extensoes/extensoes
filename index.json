@@ -35,12 +35,12 @@
         "name": "Momoiro Library",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.27.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.28.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104027,
-        "versionName": "1.4.27",
+        "versionCode": 104028,
+        "versionName": "1.4.28",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
