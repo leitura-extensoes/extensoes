@@ -8,4 +8,4 @@ ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyom
 LerHentaispt-BR"https://lerhentais.com
 Û
 Momoiro Library4eu.kanade.tachiyomi.extension.all.fontesunidas.mihonÄ
-mhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.35.apkShttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"1.4(ã¬21.4.358B8í»šŠøÿ—ÃMomoiro Libraryall"https://lerhentais.com
+mhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.36.apkShttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"1.4(ä¬21.4.368B8í»šŠøÿ—ÃMomoiro Libraryall"https://lerhentais.com
