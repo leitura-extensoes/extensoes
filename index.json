@@ -11,14 +11,14 @@
     "extensions": [
       {
         "name": "LerHentais",
-        "packageName": "eu.kanade.tachiyomi.extension.pt.lerhentais",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.lerhentais.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.5.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.6.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 106005,
-        "versionName": "1.4.5",
+        "versionCode": 106006,
+        "versionName": "1.4.6",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
