@@ -4,7 +4,7 @@ Bhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/mainª­
 Ð
 
 LerHentais1eu.kanade.tachiyomi.extension.pt.lerhentais.mihonÄ
-jhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.10.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(š¼21.4.108B5šÛ³å£—¸Ó
+jhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.11.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(›¼21.4.118B5šÛ³å£—¸Ó
 LerHentaispt-BR"https://lerhentais.com
 ×
 Rios Gonner4eu.kanade.tachiyomi.extension.all.fontesunidas.mihonÈ
