@@ -35,12 +35,12 @@
         "name": "Rios Gonner",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.50.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.51.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104050,
-        "versionName": "1.4.50",
+        "versionCode": 104051,
+        "versionName": "1.4.51",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -48,6 +48,28 @@
             "name": "Rios Gonner",
             "language": "all",
             "homeUrl": "https://lerhentais.com",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
+      },
+      {
+        "name": "Pawchive",
+        "packageName": "eu.kanade.tachiyomi.extension.all.pawchive.mihon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.pawchive-v1.4.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/pawchive.png"
+        },
+        "extensionLib": "1.4",
+        "versionCode": 104001,
+        "versionName": "1.4.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": 4284527942812494681,
+            "name": "Pawchive",
+            "language": "all",
+            "homeUrl": "https://pawchive.pw",
             "mirrorUrls": [],
             "message": null
           }
