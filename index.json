@@ -35,12 +35,12 @@
         "name": "Rios Gonner",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.49.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.50.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104049,
-        "versionName": "1.4.49",
+        "versionCode": 104050,
+        "versionName": "1.4.50",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
