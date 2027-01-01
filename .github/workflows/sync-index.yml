@@ -8,9 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for d in v144 v145 v146 v147 v148 v149 v14{10..57}; do mkdir -p $d; cp index.pb $d/index.pb; done
+          for d in v144 v145 v146 v147 v148 v149 v14{10..58}; do mkdir -p $d; cp index.pb $d/index.pb; done
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A
-          git commit -m "Atualizar index.pb anti-cache v144-v1457 (Pawchive v1.4.7)"
+          git commit -m "Atualizar index.pb anti-cache v144-v1458 (Pawchive v1.4.8)"
           git push
