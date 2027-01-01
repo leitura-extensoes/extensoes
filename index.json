@@ -13,12 +13,12 @@
         "name": "LerHentais",
         "packageName": "eu.kanade.tachiyomi.extension.pt.lerhentais.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.11.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.12.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 106011,
-        "versionName": "1.4.11",
+        "versionCode": 106012,
+        "versionName": "1.4.12",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -35,12 +35,12 @@
         "name": "Rios Gonner",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.48.apk",
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.49.apk",
           "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104048,
-        "versionName": "1.4.48",
+        "versionCode": 104049,
+        "versionName": "1.4.49",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
