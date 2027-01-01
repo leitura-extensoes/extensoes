@@ -4,8 +4,8 @@ Bhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/mainª­
 Ð
 
 LerHentais1eu.kanade.tachiyomi.extension.pt.lerhentais.mihonÄ
-jhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.11.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(›¼21.4.118B5šÛ³å£—¸Ó
+jhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-pt.lerhentais-v1.4.12.apkVhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/lerhentais.png"1.4(œ¼21.4.128B5šÛ³å£—¸Ó
 LerHentaispt-BR"https://lerhentais.com
 ×
 Rios Gonner4eu.kanade.tachiyomi.extension.all.fontesunidas.mihonÈ
-mhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.48.apkWhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"1.4(ð¬21.4.488B4í»šŠøÿ—ÃRios Gonnerall"https://lerhentais.com
+mhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.49.apkWhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"1.4(ñ¬21.4.498B4í»šŠøÿ—ÃRios Gonnerall"https://lerhentais.com
