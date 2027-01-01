@@ -32,20 +32,20 @@
         ]
       },
       {
-        "name": "Momoiro Library",
+        "name": "Rios Gonner",
         "packageName": "eu.kanade.tachiyomi.extension.all.fontesunidas.mihon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.46.apk",
-          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/momoiro.png"
+          "apkUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.47.apk",
+          "iconUrl": "https://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 104046,
-        "versionName": "1.4.46",
+        "versionCode": 104047,
+        "versionName": "1.4.47",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": 614283950172839405,
-            "name": "Momoiro Library",
+            "name": "Rios Gonner",
             "language": "all",
             "homeUrl": "https://lerhentais.com",
             "mirrorUrls": [],
