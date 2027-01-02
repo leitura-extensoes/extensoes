@@ -11,4 +11,4 @@ LerHentaispt-BR"https://lerhentais.com
 mhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.fontesunidas-v1.4.51.apkWhttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/rios-gonner.png"1.4(ó¬21.4.518B4í»šŠøÿ—ÃRios Gonnerall"https://lerhentais.com
 Ã
 Pawchive0eu.kanade.tachiyomi.extension.all.pawchive.mihonÁ
-ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.pawchive-v1.4.10.apkThttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/pawchive.png"1.4(Ê¬21.4.108B.ÙÖËìêîìº;Pawchiveall"https://pawchive.pw
+ihttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/apk/tachiyomi-all.pawchive-v1.4.11.apkThttps://raw.githubusercontent.com/leitura-extensoes/extensoes/main/icon/pawchive.png"1.4(Ë¬21.4.118B.ÙÖËìêîìº;Pawchiveall"https://pawchive.pw
